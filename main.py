@@ -3,12 +3,11 @@
 import os
 
 RECIPE_LINES = [
-    "CURRY-LEAF TAMARIND FRIED RICE",
-    "400g cold cooked rice. Sauce: 2 tbsp tamarind, 1 tbsp soy, 2 tsp fish sauce, 1 tsp sugar, 1/2 tsp salt. 3 eggs (150g), 150g chicken thigh cubes, 60g peas, 60g carrot. Aromatics: 20 curry leaves, 1 tsp mustard seed, 2 chillies, 60g shallot, 20g garlic, 1 tsp turmeric.",
-    "Coconut oil 2 tbsp, high 1 min: mustard seed pops 20 sec, leaves + chillies crisp 20 sec, out. Chicken high 3 min, edges brown. Shallot + garlic 1 min golden, peas + carrot 1 min. Push aside, eggs scramble 30 sec, ribbons.",
-    "Rice in, break lumps, high 3 min, press 30 sec to crisp. Sauce round hot pan edge, toss 1 min glossy, turmeric through. Off heat: 1 tbsp lime, leaves back, 30g cashews. Smoky, sour-savoury, crunchy.",
-    "Variations: 1) 150g prawns swap chicken, 90 sec only. 2) 150g mushrooms browned 4 min, +1 tsp soy.",
-    "Tips: 1) Separate: cold dry rice, spread 10 min uncovered. 2) Smoky: sauce on bare hot metal, rice pressed 30 sec. 3) Never soggy: dry veg, sauce last, serve now, no lid.",
+    "PRAWN-HEAD OIL & TAMARIND FRIED RICE",
+    "400g cold cooked jasmine rice. Protein: 160g prawns, heads saved (200g shells ok). Sauce: 2 tsp fish sauce, 2 tsp tamarind, 2 tsp palm sugar, 1 tsp soy. Veg: 70g peas, 50g chives, 3cm. Egg: 2 eggs (100g) beaten. Aromatics: shallot 25g, garlic 12g, chilli 1, scallion whites 30g.",
+    "1) Med-high, 2 tbsp oil: heads 3 min, press till brick-red; strain, top up to 2 tbsp. 2) High, 1 tbsp prawn oil: egg 30 sec ribbons, out; prawns 90 sec, pink, out. 3) High, 1 tbsp oil: scallion whites char 30 sec, black-edged; shallot/garlic/chilli 30 sec pale gold. 4) High: rice press 30 sec, toss 90 sec. Sauce round hot edge, toss 30 sec till glossy, sweet-sour first, savoury last. Peas, prawns, egg, chives 30 sec; lime wedges.",
+    "Variations: 1) Squid rings 120g, 45 sec. 2) No heads: shrimp paste 1 tsp, 20 sec, chicken 150g.",
+    "Tips: 1) Separate: tray-dry 20 min, break lumps cold. 2) Smoky: head oil, charred scallion, pressed rice. 3) Never soggy: 25ml sauce late, serve now.",
 ]
 
 ENTRY = "\n".join(RECIPE_LINES)

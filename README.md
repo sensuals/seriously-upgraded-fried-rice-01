@@ -9,11 +9,11 @@ https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa
 
 `main.py` writes one complete fried rice recipe to `/output/entry.txt`
 (or to `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set). The
-recipe upgrades a plain bowl of cooked rice with a curry-leaf and
-mustard-seed tempering, a tamarind sauce, exact amounts for the sauce,
-protein, vegetables, egg and aromatics, timed steps a beginner can
-follow, two variations and three tips for grains that stay separate,
-smoky and never soggy.
+recipe upgrades a plain bowl of cooked rice with brick-red prawn-head
+oil and a tamarind sauce, exact amounts for the sauce, protein,
+vegetables, egg and aromatics, timed steps a beginner can follow, two
+variations and three tips for grains that stay separate, smoky and
+never soggy.
 
 Run it with:
 
