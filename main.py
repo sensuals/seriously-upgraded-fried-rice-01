@@ -4,11 +4,11 @@ import os
 
 RECIPE_LINES = [
     "CURRY-LEAF TAMARIND FRIED RICE",
-    "400g cold cooked rice (2 servings). Sauce: 2 tbsp tamarind paste, 1 tbsp light soy, 2 tsp fish sauce, 1 tsp sugar, 1/2 tsp salt. 3 eggs (150g) beaten, 150g chicken thigh in 1cm cubes, 60g peas, 60g carrot dice. Aromatics: 20 curry leaves, 1 tsp mustard seeds, 2 dried chillies, 60g shallots sliced, 20g garlic minced, 1 tsp turmeric, 2 tbsp coconut oil.",
-    "High heat, oil 1 min: mustard seeds pop 20 sec, curry leaves + chillies crisp 20 sec, lift leaves out. Chicken high 3 min till edges brown. Shallot + garlic 1 min golden, peas + carrot 1 min. Push aside, eggs in, scramble 30 sec into soft ribbons.",
-    "Rice in, break every lump: high 3 min tossing, press flat 30 sec for crisp grains. Sauce round the bare hot pan edge, toss 1 min till glossy, turmeric through. Off heat: 1 tbsp lime juice, leaves back, 30g toasted cashews. Smoky, sour-savoury, crunchy, grains separate.",
-    "Variations: 1) Prawn: 150g prawns instead of chicken, 90 sec only. 2) Mushroom: 150g mushrooms browned 4 min, add 1 tsp soy.",
-    "Tips: 1) Separate: cold dry rice spread 10 min, never cover it hot. 2) Smoky: sauce on bare hot metal, rice pressed 30 sec undisturbed. 3) Never soggy: dry veg, sauce last, serve at once, no lid.",
+    "400g cold cooked rice. Sauce: 2 tbsp tamarind, 1 tbsp soy, 2 tsp fish sauce, 1 tsp sugar, 1/2 tsp salt. 3 eggs (150g), 150g chicken thigh cubes, 60g peas, 60g carrot. Aromatics: 20 curry leaves, 1 tsp mustard seed, 2 chillies, 60g shallot, 20g garlic, 1 tsp turmeric.",
+    "Coconut oil 2 tbsp, high 1 min: mustard seed pops 20 sec, leaves + chillies crisp 20 sec, out. Chicken high 3 min, edges brown. Shallot + garlic 1 min golden, peas + carrot 1 min. Push aside, eggs scramble 30 sec, ribbons.",
+    "Rice in, break lumps, high 3 min, press 30 sec to crisp. Sauce round hot pan edge, toss 1 min glossy, turmeric through. Off heat: 1 tbsp lime, leaves back, 30g cashews. Smoky, sour-savoury, crunchy.",
+    "Variations: 1) 150g prawns swap chicken, 90 sec only. 2) 150g mushrooms browned 4 min, +1 tsp soy.",
+    "Tips: 1) Separate: cold dry rice, spread 10 min uncovered. 2) Smoky: sauce on bare hot metal, rice pressed 30 sec. 3) Never soggy: dry veg, sauce last, serve now, no lid.",
 ]
 
 ENTRY = "\n".join(RECIPE_LINES)
