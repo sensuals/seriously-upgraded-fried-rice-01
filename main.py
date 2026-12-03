@@ -3,11 +3,11 @@
 import os
 
 RECIPE_LINES = [
-    "PRAWN-HEAD OIL & TAMARIND FRIED RICE",
-    "400g cold cooked jasmine rice. Protein: 160g prawns, heads saved (200g shells ok). Sauce: 2 tsp fish sauce, 2 tsp tamarind, 2 tsp palm sugar, 1 tsp soy. Veg: 70g peas, 50g chives, 3cm. Egg: 2 eggs (100g) beaten. Aromatics: shallot 25g, garlic 12g, chilli 1, scallion whites 30g.",
-    "1) Med-high, 2 tbsp oil: heads 3 min, press till brick-red; strain, top up to 2 tbsp. 2) High, 1 tbsp prawn oil: egg 30 sec ribbons, out; prawns 90 sec, pink, out. 3) High, 1 tbsp oil: scallion whites char 30 sec, black-edged; shallot/garlic/chilli 30 sec pale gold. 4) High: rice press 30 sec, toss 90 sec. Sauce round hot edge, toss 30 sec till glossy, sweet-sour first, savoury last. Peas, prawns, egg, chives 30 sec; lime wedges.",
-    "Variations: 1) Squid rings 120g, 45 sec. 2) No heads: shrimp paste 1 tsp, 20 sec, chicken 150g.",
-    "Tips: 1) Separate: tray-dry 20 min, break lumps cold. 2) Smoky: head oil, charred scallion, pressed rice. 3) Never soggy: 25ml sauce late, serve now.",
+    "DOUCHI PORK CRISP & CHARRED CABBAGE FRIED RICE",
+    "For 2. 400g cold cooked jasmine rice. Protein: 180g pork belly, 1cm cubes. Egg: 2 eggs (100g)+1 yolk beaten. Sauce: 2 tsp light soy, 1 tsp each dark soy, black vinegar; 2 tsp sugar. Douchi 1.5 tbsp rinse-chop. Veg: 120g dry cabbage 2cm, 50g scallion greens 3cm. Aromatics: garlic 15g, ginger 10g grated, chilli 1.",
+    "1) Med, dry pan: pork 6 min till crisp gold; out, keep 2 tbsp fat. 2) High, 1 tbsp fat: egg 30 sec ribbons, out; cabbage press 60 sec char-spotted, out. 3) High, 1 tbsp fat: douchi/garlic/ginger/chilli 30 sec dark, fragrant. 4) High: rice press 40 sec, toss 90 sec till grains jump. Sauce round edge 20 sec caramel smoke, toss 30 sec. Pork, cabbage, egg 40 sec; scallion.",
+    "Variations: 1) Chicken thigh 180g 1cm, 4 min crisp. 2) Tofu 180g oil-fry 3 min, douchi same.",
+    "Tips: 1) Separate: cold dry rice, break lumps, one pan layer. 2) Smoky: pork fat, charred cabbage, caramel sauce edge. 3) Never soggy: cabbage dry, 20ml sauce, serve now.",
 ]
 
 ENTRY = "\n".join(RECIPE_LINES)
